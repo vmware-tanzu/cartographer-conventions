@@ -1,6 +1,6 @@
 module github.com/vmware-tanzu/cartographer-conventions
 
-go 1.27.3
+go 1.27.5
 
 replace github.com/vmware-tanzu/cartographer-conventions/webhook => ./webhook
 
