@@ -1,6 +1,6 @@
 module github.com/vmware-tanzu/cartographer-conventions/tools
 
-go 1.27.3
+go 1.27.5
 
 require (
 	carvel.dev/ytt v0.55.4

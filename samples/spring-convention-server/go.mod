@@ -1,6 +1,6 @@
 module github.com/vmware-tanzu/cartographer-conventions/samples/spring-convention-server
 
-go 1.27.3
+go 1.27.5
 
 replace github.com/vmware-tanzu/cartographer-conventions/webhook => ../../webhook
 
